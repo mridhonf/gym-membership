@@ -1,0 +1,4 @@
+project_id = "iron-hub"
+
+[functions.ironhub-api]
+verify_jwt = false

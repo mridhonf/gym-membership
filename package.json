@@ -1,0 +1,17 @@
+{
+  "name": "iron-hub-gym-app",
+  "version": "6.0.0",
+  "private": true,
+  "workspaces": [
+    "client"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "check": "npm run check -w client",
+    "seed:demo": "node --env-file=.env scripts/seed-demo-users.mjs"
+  }
+}
