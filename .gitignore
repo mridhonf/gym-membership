@@ -11,3 +11,5 @@ client/.env.*
 *.log
 .DS_Store
 Thumbs.db
+
+supabase/.temp/
